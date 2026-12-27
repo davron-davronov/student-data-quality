@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.ipynb_checkpoints/
+.local/
+data/*
+!data/SOURCE.md
+*.csv
+!reports/*.csv
+
+!data/students_full_missing_2000.csv

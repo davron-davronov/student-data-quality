@@ -1,0 +1,11 @@
+﻿,empty,unique,type,empty_pct
+balance,223,1750,float64,11.15
+surname,216,24,object,10.8
+age,213,33,float64,10.65
+name,210,32,object,10.5
+gender,200,2,object,10.0
+income,197,1720,float64,9.85
+car_brand,197,10,object,9.85
+profession,193,12,object,9.65
+city,192,18,object,9.6
+target,0,2,int64,0.0
